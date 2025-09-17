@@ -183,7 +183,7 @@ export default function App() {
 
           <div className="mt-8 p-4 bg-green-950/20 rounded-lg border border-green-400/20 shadow-[inset_0_0_20px_rgba(34,197,94,0.05)]">
             <p className="text-green-200/70 text-sm italic">
-              Note: As you complete more projects during your internship, like building a predictive model or creating a dashboard, you can add them here with a similar format. You can also add your university projects if they are relevant.
+              {/* Note: As you complete more projects during your internship, like building a predictive model or creating a dashboard, you can add them here with a similar format. You can also add your university projects if they are relevant. */}
             </p>
           </div>
         </Card>
